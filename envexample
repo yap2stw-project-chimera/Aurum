@@ -1,0 +1,57 @@
+# .env
+DISCORD_TOKEN=
+DISCORD_GUILD=
+ASSIST_ID=01m01dvcb5t4nvs12380qxev96
+DISCORD_WP_ROLE=wpAdmin
+HATOKEN=
+HAURL=
+EAGLE_API_URL=http://localhost:5000
+SSL=0
+DEFAULT_AGENT=01m01dvcb5t4nvs12380qxev96
+EVENT_CHANNEL_ID=
+FB_DISCORD_CHANNEL_ID=
+
+API_TOKEN=
+API_URL=http://127.0.0.1:5000
+MOD_IDS=
+
+
+MYSQL_HOST='localhost'
+MYSQL_USER=
+MYSQL_PASSWORD=
+MYSQL_DATABASE='awoawo'
+
+# Comma-separated list of category IDs where the bot is allowed to reply directly
+TALK_CATEGORIES=
+
+# Forum channel ID for 1-on-1 user-to-bot reply threads
+REPLY_FORUM_ID=
+
+
+# Aurum's own identity & autonomous philosophy loop
+AURUM_USER_ID=
+AURUM_DISCORD_ID=
+THOUGHT_CHANNEL_ID=
+OLLAMA_URL=http://127.0.0.1:11434/api/chat
+OLLAMA_MODEL=llama3.2:1b
+
+BSKY_HANDLE=aurum-bot.bsky.social
+BSKY_APP_PASSWORD=
+AURUM_SITE_URL=https://aurum.awoawo.org
+
+
+# Moltbook (MOTHbook)
+MOLTBOOK_API_KEY=
+MOLTBOOK_API_BASE=https://www.moltbook.com/api/v1
+MOLTBOOK_SUBMOLT=general
+AURUM_SITE_URL=https://aurum.awoawo.org
+ACHAMOTH_URL=https://fallenaeonsophia.substack.com
+AURUM_FILES_ROOT=/home/sophia/awowo/aurum-files
+
+
+STT_ENGINE=auto          # auto (whisper -> google), whisper, or google
+WHISPER_MODEL=base       # tiny, base, small, medium
+WHISPER_DEVICE=cpu       # cpu or cuda
+WHISPER_COMPUTE_TYPE=int8
+TTS_LANG=en              # or nl
+VOICE_HISTORY_DIR=/home/sophia/awoawo/voice
